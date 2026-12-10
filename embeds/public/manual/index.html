@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<meta content="Guía de uso del visualizador La Ruta de la Plata, con demostraciones de sus gráficos y un tutorial para reutilizar datos de las elecciones de Panamá 2024." name="description"/>
+<title>La Ruta de la Plata · Manual de usuario</title>
+<link href="/manual/manual.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+<div class="project-bar"><div><a href="https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/">La Ruta de la Plata</a></div></div><div class="project-banner">
+<img alt="" fetchpriority="high" src="https://www.libertadciudadana.org/wp-content/uploads/2026/03/Header-3_Header-scaled.jpg"/>
+</div><header class="hero">
+<div class="hero-inner"><h1>La Ruta de la Plata</h1><p class="subtitle"><strong>Manual de usuario · Elecciones generales de Panamá 2024</strong></p><p class="intro">Consulta cuánto dinero reportó una candidatura, quién hizo un aporte o qué pagos recibió un proveedor. El visualizador reúne informes de 161 candidaturas, entre autoridades electas y otras candidaturas presidenciales. La muestra se concentra en el financiamiento reportado como privado.</p><p class="actions"><a href="https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/">Abrir el visualizador</a><a href="#descargar-y-reutilizar-los-datos-crudos">Ir a la descarga de datos</a></p></div>
+</header>
+<div class="layout">
+<nav aria-label="Contenido del manual" class="toc">
+<h2>En esta guía</h2>
+<ul><li><a href="#1-orientarse-en-la-pagina">Orientarse</a></li>
+<li><a href="#2-explorar-las-candidaturas">Candidaturas</a></li>
+<li><a href="#3-seguir-el-dinero-que-entra">Ingresos</a></li>
+<li><a href="#4-explorar-cuando-y-en-que-se-gasto">Gastos</a></li>
+<li><a href="#5-buscar-y-consultar-fichas">Buscador y fichas</a></li>
+<li><a href="#6-reutilizar-un-grafico">Reutilizar gráficos</a></li>
+<li><a href="#7-consultar-la-metodologia-o-reportar-un-dato">Metodología y consultas</a></li>
+<li><a href="#descargar-y-reutilizar-los-datos-crudos">Descarga y reutilización de datos</a></li></ul>
+</nav>
+<main id="contenido">
+<section aria-labelledby="1-orientarse-en-la-pagina"><h2 id="1-orientarse-en-la-pagina">1. Orientarse en la página</h2><p>Abre <strong>La Ruta de la Plata</strong> y desplázate hacia abajo. Después de la introducción y las cifras de la muestra encontrarás <strong>Candidaturas</strong>, <strong>Ingresos</strong>, <strong>Gastos</strong> y <strong>Base de datos y metodología</strong>. Para ir directo a una sección en computadora, usa <code>Ctrl + F</code> en Windows o <code>⌘ + F</code> en Mac y escribe su nombre.</p><p>Las pestañas situadas sobre un gráfico cambian solo esa visualización. Si vas a comparar dos gráficos, comprueba la pestaña activa en cada uno. En el celular, desliza horizontalmente dentro del gráfico si parte del eje o del mapa queda fuera de la pantalla.</p><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Página pública de La Ruta de la Plata con su título y la introducción al visualizador." class="figure-button" type="button"><img alt="Página pública de La Ruta de la Plata con su título y la introducción al visualizador." decoding="async" loading="lazy" src="/manual/01-portada.jpg"/></button><figcaption><span>La página reúne los gráficos, el buscador y el acceso a los datos.</span></figcaption></figure></section>
+<section aria-labelledby="2-explorar-las-candidaturas"><h2 id="2-explorar-las-candidaturas">2. Explorar las candidaturas</h2><h3>Paridad de género por provincia</h3><ol>
+<li>En <strong>Candidaturas → Distribución por género</strong>, elige <strong>Diputado(a)</strong> o <strong>Alcalde</strong> para ver la proporción de mujeres por provincia o comarca. <strong>Presidente</strong> muestra la misma proporción nacional sobre todo el mapa.</li>
+<li>Pasa el cursor sobre un territorio para leer el porcentaje y el número de mujeres, hombres y candidaturas analizadas. La leyenda va de azul (<strong>Todos varones</strong>) a rojo (<strong>Todas mujeres</strong>), con amarillo para el <strong>50 %</strong>. El gris indica <strong>Sin datos</strong>.</li>
+<li>Cambia de <strong>Diputado(a)</strong> a <strong>Alcalde</strong> y vuelve al mismo territorio. El mapa se actualiza con el cargo. Las barras al costado muestran los recuentos de los tres cargos y sirven como referencia para comparar la muestra.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Mapa provincial de Panamá, selector de cargo, leyenda de paridad y barras por género." class="figure-button" type="button"><img alt="Mapa provincial de Panamá, selector de cargo, leyenda de paridad y barras por género." decoding="async" loading="lazy" src="/manual/02-paridad.jpg"/></button><figcaption><span>La demostración alterna entre las vistas de diputaciones, alcaldías y Presidencia.</span><button aria-label="Ver demostración. Mapa provincial de Panamá, selector de cargo, leyenda de paridad y barras por género." class="demo-button" data-src="/manual/paridad.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure></section>
+<section aria-labelledby="3-seguir-el-dinero-que-entra"><h2 id="3-seguir-el-dinero-que-entra">3. Seguir el dinero que entra</h2><h3>Ingresos de campaña por candidatura</h3><ol>
+<li>En <strong>Candidaturas por volumen de fondos</strong>, elige <strong>Presidente</strong>, <strong>Diputado(a)</strong> o <strong>Alcalde</strong>. Cambian las candidaturas visibles y la escala del eje horizontal, que muestra los ingresos en balboas. Los colores se leen con la leyenda de partidos y de libre postulación.</li>
+<li>Pasa el cursor sobre una burbuja para ver el nombre, el cargo, el partido y los fondos reportados. La posición más a la derecha indica un monto mayor dentro de esa vista. La altura permite separar las burbujas que aparecen juntas.</li>
+<li>En <strong>Alcalde</strong>, selecciona la burbuja de <strong>Mayer Mizrachi</strong> para abrir su ficha y pasar del monto a los movimientos que lo componen. Selecciona <strong>Cerrar ficha</strong> para volver al gráfico.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Gráfico de burbujas de ingresos de candidaturas con pestañas de cargo y leyenda de partidos." class="figure-button" type="button"><img alt="Gráfico de burbujas de ingresos de candidaturas con pestañas de cargo y leyenda de partidos." decoding="async" loading="lazy" src="/manual/03-candidaturas.jpg"/></button><figcaption><span>La demostración recorre los tres cargos y abre una ficha desde el gráfico.</span><button aria-label="Ver demostración. Gráfico de burbujas de ingresos de candidaturas con pestañas de cargo y leyenda de partidos." class="demo-button" data-src="/manual/candidaturas.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure><h3>Promedio de ingresos por género</h3><ol>
+<li>Elige <strong>Todas</strong>, <strong>Presidente</strong>, <strong>Diputado(a)</strong> o <strong>Alcalde</strong>. Cada pestaña recalcula el ingreso promedio de mujeres y hombres, el número de candidaturas de cada grupo y la diferencia que aparece en <strong>Brecha promedio</strong>.</li>
+<li>Alterna entre <strong>Alcalde</strong> y <strong>Diputado(a)</strong>. Lee primero el monto al final de cada barra y después la cantidad de candidaturas junto al nombre del grupo. Las barras y el recuadro muestran el resultado de la pestaña activa.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Comparación de ingresos promedio de mujeres y hombres con el número de candidaturas por grupo." class="figure-button" type="button"><img alt="Comparación de ingresos promedio de mujeres y hombres con el número de candidaturas por grupo." decoding="async" loading="lazy" src="/manual/04-promedio.jpg"/></button><figcaption><span>La demostración compara la muestra completa con alcaldías y diputaciones.</span><button aria-label="Ver demostración. Comparación de ingresos promedio de mujeres y hombres con el número de candidaturas por grupo." class="demo-button" data-src="/manual/promedio.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure><h3>Tipos de financiamiento privado</h3><ol>
+<li>En <strong>Financiación por tipo</strong>, elige <strong>Todas</strong>, <strong>Presidente</strong>, <strong>Diputado(a)</strong> o <strong>Alcalde</strong>. El anillo y la lista lateral recalculan el reparto entre donaciones privadas y recursos propios para esa cobertura.</li>
+<li>Selecciona un tramo del anillo o su fila en la lista. El centro deja de mostrar el total y pasa a mostrar el <strong>monto y porcentaje</strong> del tipo elegido. Las demás categorías se atenúan. Pulsa fuera del gráfico para recuperar el total.</li>
+<li>Prueba <strong>Donación privada · cheque / ACH</strong> en <strong>Todas</strong> y después en <strong>Alcalde</strong>. Selecciona la misma categoría en ambas vistas para comparar su proporción dentro del total de cada grupo.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Anillo del financiamiento privado acompañado por cinco tipos de ingresos y sus montos." class="figure-button" type="button"><img alt="Anillo del financiamiento privado acompañado por cinco tipos de ingresos y sus montos." decoding="async" loading="lazy" src="/manual/05-tipos.jpg"/></button><figcaption><span>La demostración destaca una categoría y luego cambia la cobertura.</span><button aria-label="Ver demostración. Anillo del financiamiento privado acompañado por cinco tipos de ingresos y sus montos." class="demo-button" data-src="/manual/tipos.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure><h3>Donantes por candidatura</h3><ol>
+<li>En <strong>Donantes</strong>, elige <strong>Presidente</strong>, <strong>Diputado(a)</strong> o <strong>Alcalde</strong>. Las burbujas se recalculan según las contribuciones a candidaturas de ese cargo. Si cambia la escala, vuelve a leer los valores del eje antes de comparar.</li>
+<li>Pasa el cursor sobre una burbuja y lee <strong>Donaciones para este cargo</strong>. Ese monto corresponde al filtro activo. Prueba primero con una burbuja aislada a la derecha para identificar a un aportante y su monto.</li>
+<li>Selecciona la burbuja para abrir la ficha. Allí puedes revisar la tabla con las candidaturas receptoras y consultar aportes a otros cargos, si los hay. Usa <strong>Cerrar ficha</strong> para regresar a la vista filtrada.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Gráfico de burbujas de donantes con pestañas por cargo y eje de montos." class="figure-button" type="button"><img alt="Gráfico de burbujas de donantes con pestañas por cargo y eje de montos." decoding="async" loading="lazy" src="/manual/06-donantes.jpg"/></button><figcaption><span>La demostración muestra cómo cada cargo cambia la distribución de aportes.</span><button aria-label="Ver demostración. Gráfico de burbujas de donantes con pestañas por cargo y eje de montos." class="demo-button" data-src="/manual/donantes.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure><h3>Mayores donantes</h3><ol>
+<li>Elige <strong>Todas</strong>, <strong>Presidente</strong>, <strong>Diputado(a)</strong> o <strong>Alcalde</strong>. Cambian los cinco mayores aportantes de esa cobertura, sus barras y el total de referencia. El tramo gris del anillo reúne los demás aportes.</li>
+<li>Selecciona un tramo de color del anillo o la fila con el nombre del aportante. En el centro verás su monto y su porcentaje dentro de la cobertura. Pulsa otra vez sobre la misma fila o fuera del gráfico para regresar a la vista general.</li>
+<li>Pasa el cursor sobre un segmento de una <strong>barra horizontal</strong>, debajo del nombre de quien aportó. El mensaje identifica la candidatura receptora y el monto de ese segmento. Prueba con dos segmentos de una misma barra para ver cómo se distribuyó el aporte.</li>
+</ol><p>Si aparecen nombres parecidos o aportantes que llaman la atención, revisa el registro y su informe original antes de agruparlos o interpretarlos.</p><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Anillo y barras segmentadas de los cinco mayores donantes de la vista seleccionada." class="figure-button" type="button"><img alt="Anillo y barras segmentadas de los cinco mayores donantes de la vista seleccionada." decoding="async" loading="lazy" src="/manual/07-mayores.jpg"/></button><figcaption><span>La demostración selecciona un aportante y recalcula los cinco mayores para alcaldías.</span><button aria-label="Ver demostración. Anillo y barras segmentadas de los cinco mayores donantes de la vista seleccionada." class="demo-button" data-src="/manual/mayores.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure></section>
+<section aria-labelledby="4-explorar-cuando-y-en-que-se-gasto"><h2 id="4-explorar-cuando-y-en-que-se-gasto">4. Explorar cuándo y en qué se gastó</h2><h3>Cronología de gastos</h3><ol>
+<li>En <strong>Línea de tiempo de gastos</strong>, elige <strong>Todas</strong>, <strong>Presidente</strong>, <strong>Diputado(a)</strong> o <strong>Alcalde</strong>. Cambia la serie de gastos semanales. Comprueba la escala vertical en balboas cuando alternes entre coberturas.</li>
+<li>Pasa el cursor cerca de un punto de la línea. El recuadro muestra la semana, el monto reportado y la cantidad de registros. Acerca el cursor a una <strong>bandera</strong> para leer el hito electoral de esa fecha.</li>
+<li>Busca el pico de fines de abril y comienzos de mayo en <strong>Todas</strong>, pasa el cursor para identificar la semana y cambia a <strong>Alcalde</strong> para explorar ese mismo periodo. La cronología se construye con los gastos que tienen fecha utilizable.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Línea de tiempo de gastos con pestañas de cobertura y banderas sobre fechas del proceso electoral." class="figure-button" type="button"><img alt="Línea de tiempo de gastos con pestañas de cobertura y banderas sobre fechas del proceso electoral." decoding="async" loading="lazy" src="/manual/08-cronologia.jpg"/></button><figcaption><span>La demostración cambia la cobertura y consulta una bandera del calendario electoral.</span><button aria-label="Ver demostración. Línea de tiempo de gastos con pestañas de cobertura y banderas sobre fechas del proceso electoral." class="demo-button" data-src="/manual/cronologia.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure><h3>Tipo de gasto de campaña</h3><ol>
+<li>En <strong>Tipo de gastos de campaña</strong>, el resumen muestra el gasto de toda la muestra por categoría. El tamaño de cada rectángulo representa su monto. Pasa el cursor sobre un bloque para consultar su nombre completo, monto y cantidad de registros.</li>
+<li>Selecciona <strong>Publicidad y Promoción</strong> para abrir el desglose. El encabezado muestra la categoría seleccionada y su monto. Cada rectángulo pasa a representar un concepto, como <strong>Artículos promocionales</strong> o <strong>Manejo de redes sociales</strong>.</li>
+<li>Pasa el cursor sobre un concepto para ver su contribución al total de la categoría. Usa <strong>Volver al resumen</strong> para comparar con otra categoría, como <strong>Personal de Campaña</strong>. La navegación del gráfico se hace desde los rectángulos y el botón de regreso.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Desglose de Publicidad y Promoción con un concepto destacado y el botón Volver al resumen." class="figure-button" type="button"><img alt="Desglose de Publicidad y Promoción con un concepto destacado y el botón Volver al resumen." decoding="async" loading="lazy" src="/manual/09-gastos.jpg"/></button><figcaption><span>La demostración abre Publicidad y Promoción y regresa al resumen.</span><button aria-label="Ver demostración. Desglose de Publicidad y Promoción con un concepto destacado y el botón Volver al resumen." class="demo-button" data-src="/manual/gastos.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure></section>
+<section aria-labelledby="5-buscar-y-consultar-fichas"><h2 id="5-buscar-y-consultar-fichas">5. Buscar y consultar fichas</h2><ol>
+<li>Ve a <strong>Base de datos y metodología → Buscador</strong>. Usa el campo del visualizador que dice <strong>Buscar candidaturas, donantes o proveedores</strong>.</li>
+<li>Escribe un nombre o parte de él y pulsa <strong>Buscar</strong> o <code>Enter</code>. Prueba con <strong>Lombana</strong> para ver coincidencias en candidaturas y proveedores.</li>
+<li>Selecciona el resultado del grupo que te interesa. Si hay coincidencias parecidas, verifica el cargo, el partido o la ubicación antes de abrir la ficha. Si aparecen demasiadas, añade otra parte del nombre y vuelve a pulsar <strong>Buscar</strong>. Si no encuentras resultados, prueba solo con el apellido.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Búsqueda de Lombana con coincidencias agrupadas en Candidaturas, Donantes y Proveedores." class="figure-button" type="button"><img alt="Búsqueda de Lombana con coincidencias agrupadas en Candidaturas, Donantes y Proveedores." decoding="async" loading="lazy" src="/manual/10-buscador.jpg"/></button><figcaption><span>La demostración parte del buscador y abre una ficha desde el grupo Candidaturas.</span><button aria-label="Ver demostración. Búsqueda de Lombana con coincidencias agrupadas en Candidaturas, Donantes y Proveedores." class="demo-button" data-src="/manual/buscador.gif" hidden="True" type="button">Ver demostración</button></figcaption></figure><div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Ficha</th>
+<th scope="col">Qué puedes consultar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Candidatura</strong></td>
+<td>Cargo, partido y ubicación, ingresos y gastos reportados, saldo, gráficos y tablas de aportantes y gastos.</td>
+</tr>
+<tr>
+<td><strong>Donante</strong></td>
+<td>Monto total, número de candidaturas a las que aportó, tipos de contribución y tabla de donaciones.</td>
+</tr>
+<tr>
+<td><strong>Proveedor</strong></td>
+<td>Total de gastos asociados, número de candidaturas, tipos de gasto y tabla con los pagos reportados.</td>
+</tr>
+</tbody>
+</table></div><p><strong>Explorar los gráficos dentro de una ficha.</strong> El anillo de financiación o donaciones responde al tocar un tramo o su fila. En el gráfico de gastos, toca una categoría para desglosarla. Cuando aparece la línea de tiempo, consulta cada punto para ver el detalle del periodo. Desplázate dentro de la ventana para pasar de los gráficos a las tablas y usa <strong>Cerrar ficha</strong> para volver a la página.</p><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Ficha de Ricardo Lombana con totales, financiación por tipo y botón Descargar esta tabla." class="figure-button" type="button"><img alt="Ficha de Ricardo Lombana con totales, financiación por tipo y botón Descargar esta tabla." decoding="async" loading="lazy" src="/manual/11-ficha-candidatura.jpg"/></button><figcaption><span>Desplázate dentro de la ficha para llegar a sus tablas. La cabecera de la primera ya se ve al pie de la captura.</span></figcaption></figure><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Ficha de un donante con número de candidaturas, donaciones totales y desglose por tipo." class="figure-button" type="button"><img alt="Ficha de un donante con número de candidaturas, donaciones totales y desglose por tipo." decoding="async" loading="lazy" src="/manual/12-ficha-donante.jpg"/></button><figcaption><span>En la ficha de un donante puedes pasar del total a la tabla de donaciones.</span></figcaption></figure><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Ficha de una proveedora con el total reportado, una candidatura asociada y el gráfico de gastos." class="figure-button" type="button"><img alt="Ficha de una proveedora con el total reportado, una candidatura asociada y el gráfico de gastos." decoding="async" loading="lazy" src="/manual/13-ficha-proveedor.jpg"/></button><figcaption><span>En la ficha de un proveedor, baja hasta la tabla para consultar los pagos.</span></figcaption></figure><ul>
+<li><strong>Guardar una tabla.</strong> Selecciona <strong>Descargar esta tabla</strong> sobre la tabla que te interese. El archivo CSV corresponde a esa tabla de la ficha abierta.</li>
+<li><strong>Verificar un registro.</strong> Selecciona <strong>Ver PDF</strong>, cuando aparezca en la fila, para abrir el informe del Tribunal Electoral. Contrasta el nombre, la fecha, el concepto y el monto con el documento.</li>
+<li><strong>Compartir una ficha.</strong> Con la ficha abierta, copia la dirección completa del navegador, incluido lo que aparece a partir de <code>#/ficha/</code>. <a href="https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/#/ficha/candidato/ricardo-alberto-lombana-gonzalez-presidente">Abrir la ficha de ejemplo</a>.</li>
+</ul></section>
+<section aria-labelledby="6-reutilizar-un-grafico"><h2 id="6-reutilizar-un-grafico">6. Reutilizar un gráfico</h2><p><strong>Para un informe, una nota o una presentación.</strong> Aplica el filtro que quieras mostrar y toma una captura que incluya el título, la pestaña activa y la escala o leyenda. En el pie, indica el cargo o la cobertura, la unidad y que se trata de montos reportados en la muestra. Añade el enlace al proyecto para que quien lo lea pueda explorar la visualización.</p><p><strong>Para una página web.</strong> Los gráficos interactivos se pueden insertar con los componentes del proyecto si el sitio permite HTML personalizado y scripts de tipo módulo. Este ejemplo inserta <strong>Línea de tiempo de gastos</strong>. Pega el bloque en la página que alojará el gráfico.</p><pre><code class="language-html">&lt;script type="module" src="https://fichas.panama.datos.party/visualizaciones-panama.js"&gt;&lt;/script&gt;
+&lt;panama-gastos-tiempo-chart&gt;&lt;/panama-gastos-tiempo-chart&gt;
+</code></pre><p>Si necesitas otro gráfico, conserva el script y reemplaza la etiqueta por el componente deseado. Carga el script una sola vez por página.</p><div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Gráfico</th>
+<th scope="col">Componente HTML</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paridad de género por provincia</td>
+<td><code>panama-paridad-chart</code></td>
+</tr>
+<tr>
+<td>Candidaturas por volumen de fondos</td>
+<td><code>panama-candidaturas-chart</code></td>
+</tr>
+<tr>
+<td>Promedio de ingresos por género</td>
+<td><code>panama-ingresos-genero-chart</code></td>
+</tr>
+<tr>
+<td>Financiación por tipo</td>
+<td><code>panama-financiacion-chart</code></td>
+</tr>
+<tr>
+<td>Donantes</td>
+<td><code>panama-aportantes-chart</code></td>
+</tr>
+<tr>
+<td>Mayores donantes</td>
+<td><code>panama-financiacion-top-donantes-chart</code></td>
+</tr>
+<tr>
+<td>Tipo de gastos de campaña</td>
+<td><code>panama-home-gastos-treemap-chart</code></td>
+</tr>
+</tbody>
+</table></div><p>En sitios que bloquean scripts externos, puedes publicar la captura con un enlace al visualizador o crear un gráfico propio con los datos descargados. <a href="https://github.com/matixlol/monitoreo-panama/blob/main/embeds/index.html">Ejemplos de inserción del repositorio</a>.</p></section>
+<section aria-labelledby="7-consultar-la-metodologia-o-reportar-un-dato"><h2 id="7-consultar-la-metodologia-o-reportar-un-dato">7. Consultar la metodología o reportar un dato</h2><p>En <strong>Base de datos y metodología → Metodología</strong> se describe cómo se seleccionaron y digitalizaron los informes y cómo se prepararon para visualizarlos. Consulta <strong>Preguntas frecuentes</strong> para conocer el contexto del financiamiento electoral. Si encuentras una diferencia o un registro faltante, usa el formulario del sitio e indica la ficha, el registro y el informe de referencia.</p><p><a href="https://ingresosygastos.te.gob.pa/">Informes originales en SIRIg</a> · <a href="https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/#preguntasfrecuentes">Preguntas frecuentes</a> · <a href="https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/#reportar">Reportar un dato</a></p></section>
+<section aria-labelledby="descargar-y-reutilizar-los-datos-crudos"><h2 id="descargar-y-reutilizar-los-datos-crudos">Descargar y reutilizar los datos crudos</h2><h3>Descargar la base de la muestra</h3><ol>
+<li>En la página del proyecto, baja a <strong>Base de datos y metodología → Descargar datos</strong>.</li>
+<li>Pulsa <strong>Descargar los datos</strong> y espera a que el navegador guarde <code>documentos-panama.zip</code>.</li>
+<li>Descomprime el ZIP. Elige una versión de cada tabla, según el programa que vayas a usar.</li>
+</ol><figure><button aria-haspopup="dialog" aria-label="Ampliar captura. Sección Descargar datos con el botón Descargar los datos y la descripción del archivo ZIP." class="figure-button" type="button"><img alt="Sección Descargar datos con el botón Descargar los datos y la descripción del archivo ZIP." decoding="async" loading="lazy" src="/manual/14-descarga.jpg"/></button><figcaption><span>Este botón descarga las dos tablas de la muestra. El botón de cada ficha descarga únicamente la tabla correspondiente.</span></figcaption></figure><div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Tabla</th>
+<th scope="col">Archivo CSV</th>
+<th scope="col">Archivo Excel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ingresos</strong></td>
+<td><code>documentos-ingresos.csv</code></td>
+<td><code>documentos-ingresos.xlsx</code></td>
+</tr>
+<tr>
+<td><strong>Egresos</strong></td>
+<td><code>documentos-egresos.csv</code></td>
+<td><code>documentos-egresos.xlsx</code></td>
+</tr>
+</tbody>
+</table></div><p>Cada fila corresponde a un registro extraído de un informe. Los archivos contienen datos a nivel de registro ya digitalizados y procesados por el proyecto. Para contrastarlos con la declaración original, usa <code>pdfUrl</code> y, cuando esté disponible, <code>pageNumber</code>. En la descarga revisada en diciembre de 2026 se contaron <strong>5.743 filas de ingresos</strong> y <strong>12.828 de egresos</strong>, sin incluir los encabezados. El contador que muestra el sitio puede diferir del número de filas de los archivos.</p><h3>Reconocer las columnas</h3><div class="table-wrap"><table>
+<thead>
+<tr>
+<th scope="col">Si quieres…</th>
+<th scope="col">Busca estas columnas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Filtrar por candidatura, cargo, partido o provincia</td>
+<td><code>candidateName</code>, <code>candidatePosition</code>, <code>candidateParty</code>, <code>candidateProvince</code></td>
+</tr>
+<tr>
+<td>Agrupar los movimientos por fecha</td>
+<td><code>fecha</code>. Consulta <code>rawFecha</code> si necesitas ver el valor original.</td>
+</tr>
+<tr>
+<td>Identificar al aportante y sumar ingresos</td>
+<td><code>contribuyenteNombre</code> y <code>total</code> en <strong>Ingresos</strong>. El archivo también desglosa las donaciones y los recursos propios por tipo.</td>
+</tr>
+<tr>
+<td>Identificar al proveedor y agrupar gastos</td>
+<td><code>proveedorNombre</code>, <code>GastoCategoria</code> y <code>detalleGasto</code> en <strong>Egresos</strong>.</td>
+</tr>
+<tr>
+<td>Calcular el monto de un egreso</td>
+<td>Usa <code>totalDeGastosDePropagandaYCampania</code> cuando tenga valor. Si está vacío, revisa los subtotales <code>totalGastosCampania</code> y <code>totalGastosPropaganda</code>.</td>
+</tr>
+</tbody>
+</table></div><p>Para reproducir el cálculo de gastos del visualizador, usa un solo monto por fila. Si falta el total general, suma los subtotales que estén presentes. Si ambos faltan, suma los rubros de detalle, como movilización, combustible y propaganda electoral. Conserva los campos originales para poder verificar el cálculo.</p><h3>Ejercicio en Excel o Google Sheets</h3><p><strong>¿Cuánto reportaron en ingresos las candidaturas a alcaldía de cada partido?</strong></p><ol>
+<li>Abre <code>documentos-ingresos.xlsx</code> en Excel o impórtalo en Google Sheets con <strong>Archivo → Importar</strong>. Si trabajas con el CSV, impórtalo con codificación <strong>UTF-8</strong> y separador <strong>coma</strong>. Comprueba que <code>total</code> se pueda sumar y que los importes con decimales se lean correctamente.</li>
+<li>Selecciona la tabla completa y usa <strong>Insertar → Tabla dinámica</strong>. En <strong>Filas</strong>, añade <code>candidateParty</code>. En <strong>Valores</strong>, añade <code>total</code> y elige <strong>Suma</strong>. En <strong>Filtros</strong>, añade <code>candidatePosition</code> y selecciona <strong>Alcalde</strong>.</li>
+<li>Ordena de mayor a menor por la suma. Para comprobar el cálculo, en el ZIP revisado <strong>Partido Popular</strong> suma <strong>B/. 572.771,53</strong> al aplicar ese filtro.</li>
+<li>Para dibujar el resultado, selecciona los partidos y sus sumas sin la fila de total general. Inserta un gráfico de barras. También puedes copiar esas dos columnas en Datawrapper y elegir barras. Usa un título que indique que el gráfico corresponde a las candidaturas a alcaldía incluidas en la muestra y expresa el eje en <strong>B/.</strong>.</li>
+</ol><p><a href="https://support.microsoft.com/es-es/excel/get-started/import-or-export-text-txt-or-csv-files">Importar un CSV en Excel</a> · <a href="https://support.google.com/docs/answer/1272900?hl=es">Crear una tabla dinámica en Google Sheets</a> · <a href="https://www.datawrapper.de/">Abrir Datawrapper</a></p><h3>Tres formas de continuar</h3><ul>
+<li><strong>Comparar provincias.</strong> En la misma tabla dinámica, cambia las filas a <code>candidateProvince</code> y conserva el filtro <strong>Alcalde</strong> para comparar el total reportado por provincia.</li>
+<li><strong>Explorar gastos por categoría.</strong> En la tabla de egresos, crea una columna con el monto por fila siguiendo el criterio anterior. Agrupa por <code>GastoCategoria</code> y suma esa columna para construir un gráfico de barras.</li>
+<li><strong>Publicar con contexto.</strong> Conserva el ZIP original y anota la fecha de descarga, los filtros y el cálculo empleado. Trata las fechas vacías como datos faltantes. Comparte la tabla resumida con los campos necesarios para tu gráfico y conserva las referencias al informe para poder verificar cifras atípicas.</li>
+</ul><p><strong>Crédito sugerido.</strong> <em>La Ruta de la Plata</em>, Fundación para el Desarrollo de la Libertad Ciudadana, con base en informes de ingresos y gastos del Tribunal Electoral de Panamá (SIRIg), elecciones generales de 2024. Indica si el gráfico es una elaboración propia o una captura del visualizador. <a href="https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/">Sitio del proyecto</a>.</p></section>
+</main>
+</div>
+<dialog aria-label="Captura ampliada" class="enlargement">
+<form method="dialog"><button autofocus="">Cerrar captura</button></form>
+<img alt=""/>
+</dialog>
+<script src="/manual/manual.js" type="module"></script>
+</body>
+</html>
