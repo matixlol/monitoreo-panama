@@ -4,8 +4,6 @@
 
 Consulta cuánto dinero reportó una candidatura, quién hizo un aporte o qué pagos recibió un proveedor. El visualizador reúne informes de 161 candidaturas, entre autoridades electas y otras candidaturas presidenciales. La muestra se concentra en el financiamiento reportado como privado.
 
-[Abrir el visualizador](https://www.libertadciudadana.org/proyecto/dinerolimpio/la-ruta-de-la-plata/) · [Ir a la descarga de datos](#descargar-y-reutilizar-los-datos-crudos)
-
 ## 1. Orientarse en la página
 
 Abre **La Ruta de la Plata** y desplázate hacia abajo. Después de la introducción y las cifras de la muestra encontrarás **Candidaturas**, **Ingresos**, **Gastos** y **Base de datos y metodología**. Para ir directo a una sección en computadora, usa `Ctrl + F` en Windows o `⌘ + F` en Mac y escribe su nombre.
