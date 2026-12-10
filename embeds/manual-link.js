@@ -4,6 +4,32 @@ const LINK_ID = 'panama-manual-link';
 const DIALOG_ID = 'panama-manual-dialog';
 
 const styles = `
+  #panama-manual-link {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    max-width: 58rem;
+    margin: 0 auto 1.5rem;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    background: #f2f7fa;
+    border-left: 4px solid #286b91;
+    border-radius: 6px;
+  }
+  #panama-manual-link .panama-manual-summary { flex: 1 1 25rem; }
+  #panama-manual-link h3 { margin: 0 0 .4rem; font-size: 1.2rem; font-weight: 700; }
+  #panama-manual-link p { margin: 0; }
+  #panama-manual-link button {
+    min-height: 44px;
+    max-width: 100%;
+    color: #fff;
+    background: #286b91;
+    border-color: #286b91;
+    font-weight: 600;
+  }
+  #panama-manual-link button:hover { background: #215675; border-color: #215675; }
+  #panama-manual-link button:focus-visible { outline: 2px solid #215675; outline-offset: 3px; }
   #panama-manual-dialog {
     width: min(94vw, 1160px);
     height: 92vh;
@@ -40,10 +66,6 @@ const styles = `
 `;
 
 function createManualDialog(doc, trigger) {
-  const style = doc.createElement('style');
-  style.textContent = styles;
-  doc.head.append(style);
-
   const dialog = doc.createElement('dialog');
   dialog.id = DIALOG_ID;
   dialog.setAttribute('aria-labelledby', 'panama-manual-title');
@@ -101,11 +123,18 @@ export function mountManualLink(doc) {
 
   const wrapper = doc.createElement('div');
   wrapper.id = LINK_ID;
-  wrapper.className = 'text-center mb-4';
+
+  const summary = doc.createElement('div');
+  summary.className = 'panama-manual-summary';
+  const title = doc.createElement('h3');
+  title.textContent = 'Guía de usuario';
+  const description = doc.createElement('p');
+  description.textContent = 'Explora el financiamiento electoral con los gráficos y sus filtros. Aprende a descargar los datos y reutilizarlos en tus propios análisis.';
+  summary.append(title, description);
 
   const trigger = doc.createElement('button');
   trigger.type = 'button';
-  trigger.className = 'btn btn-outline-secondary';
+  trigger.className = 'btn';
   trigger.textContent = 'Cómo utilizar esta página';
   trigger.setAttribute('aria-haspopup', 'dialog');
   trigger.setAttribute('aria-controls', DIALOG_ID);
@@ -122,6 +151,10 @@ export function mountManualLink(doc) {
     doc.documentElement.classList.add('panama-manual-open');
   });
 
-  wrapper.append(trigger);
+  const style = doc.createElement('style');
+  style.textContent = styles;
+  doc.head.append(style);
+
+  wrapper.append(summary, trigger);
   heading.before(wrapper);
 }
