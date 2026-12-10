@@ -23,7 +23,6 @@ const debugRouteAlias = () => {
 
 export default defineConfig({
   root,
-  publicDir: false,
   plugins: [react(), debugRouteAlias()],
   build: {
     outDir: resolve(root, 'dist'),

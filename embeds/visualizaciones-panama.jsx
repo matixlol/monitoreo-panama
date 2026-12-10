@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client';
+import { mountManualLink } from './manual-link.js';
 import * as d3 from 'd3';
 import ingresosDatasetUrl from './data/documentos-ingresos.csv?url';
 import egresosDatasetUrl from './data/documentos-egresos.csv?url';
@@ -1731,6 +1732,11 @@ const api = {
 if (typeof window !== 'undefined') {
   window.MonitoreoFichas = api;
   window.MonitoreoPanama = api;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => mountManualLink(document), { once: true });
+  } else {
+    mountManualLink(document);
+  }
 }
 
 export {
